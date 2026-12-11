@@ -1,6 +1,5 @@
 name: Build NativeTrainer ASI
 on: [push, workflow_dispatch]
-
 jobs:
   build:
     runs-on: windows-latest
